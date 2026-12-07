@@ -5843,6 +5843,30 @@
         "is_halftime": false,
         "status_name": "STATUS_SCHEDULED"
       }
+    },
+    "401937079": {
+      "slate_date": "20261208",
+      "posted": [],
+      "snapshot": {
+        "period": 0,
+        "state": "pre",
+        "is_final": false,
+        "is_break": false,
+        "is_halftime": false,
+        "status_name": "STATUS_SCHEDULED"
+      }
+    },
+    "401937080": {
+      "slate_date": "20261208",
+      "posted": [],
+      "snapshot": {
+        "period": 0,
+        "state": "pre",
+        "is_final": false,
+        "is_break": false,
+        "is_halftime": false,
+        "status_name": "STATUS_SCHEDULED"
+      }
     }
   },
   "dates": {
@@ -6077,6 +6101,11 @@
       "backfilled": false
     },
     "20261207": {
+      "schedule_posted": true,
+      "summary_posted": false,
+      "backfilled": false
+    },
+    "20261208": {
       "schedule_posted": false,
       "summary_posted": false,
       "backfilled": false
