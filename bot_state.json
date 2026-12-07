@@ -5672,6 +5672,114 @@
     },
     "401937096": {
       "slate_date": "20261206",
+      "posted": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "final"
+      ],
+      "snapshot": {
+        "period": 4,
+        "state": "post",
+        "is_final": true,
+        "is_break": false,
+        "is_halftime": false,
+        "status_name": "STATUS_FINAL"
+      }
+    },
+    "401937097": {
+      "slate_date": "20261206",
+      "posted": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "final"
+      ],
+      "snapshot": {
+        "period": 4,
+        "state": "post",
+        "is_final": true,
+        "is_break": false,
+        "is_halftime": false,
+        "status_name": "STATUS_FINAL"
+      }
+    },
+    "401937098": {
+      "slate_date": "20261206",
+      "posted": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "final"
+      ],
+      "snapshot": {
+        "period": 4,
+        "state": "post",
+        "is_final": true,
+        "is_break": false,
+        "is_halftime": false,
+        "status_name": "STATUS_FINAL"
+      }
+    },
+    "401937099": {
+      "slate_date": "20261206",
+      "posted": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "final"
+      ],
+      "snapshot": {
+        "period": 4,
+        "state": "post",
+        "is_final": true,
+        "is_break": false,
+        "is_halftime": false,
+        "status_name": "STATUS_FINAL"
+      }
+    },
+    "401937100": {
+      "slate_date": "20261206",
+      "posted": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "final"
+      ],
+      "snapshot": {
+        "period": 4,
+        "state": "post",
+        "is_final": true,
+        "is_break": false,
+        "is_halftime": false,
+        "status_name": "STATUS_FINAL"
+      }
+    },
+    "401937101": {
+      "slate_date": "20261206",
+      "posted": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "final"
+      ],
+      "snapshot": {
+        "period": 4,
+        "state": "post",
+        "is_final": true,
+        "is_break": false,
+        "is_halftime": false,
+        "status_name": "STATUS_FINAL"
+      }
+    },
+    "401937102": {
+      "slate_date": "20261206",
       "posted": [],
       "snapshot": {
         "period": 2,
@@ -5680,78 +5788,6 @@
         "is_break": false,
         "is_halftime": false,
         "status_name": "STATUS_IN_PROGRESS"
-      }
-    },
-    "401937097": {
-      "slate_date": "20261206",
-      "posted": [],
-      "snapshot": {
-        "period": 0,
-        "state": "pre",
-        "is_final": false,
-        "is_break": false,
-        "is_halftime": false,
-        "status_name": "STATUS_SCHEDULED"
-      }
-    },
-    "401937098": {
-      "slate_date": "20261206",
-      "posted": [],
-      "snapshot": {
-        "period": 0,
-        "state": "pre",
-        "is_final": false,
-        "is_break": false,
-        "is_halftime": false,
-        "status_name": "STATUS_SCHEDULED"
-      }
-    },
-    "401937099": {
-      "slate_date": "20261206",
-      "posted": [],
-      "snapshot": {
-        "period": 0,
-        "state": "pre",
-        "is_final": false,
-        "is_break": false,
-        "is_halftime": false,
-        "status_name": "STATUS_SCHEDULED"
-      }
-    },
-    "401937100": {
-      "slate_date": "20261206",
-      "posted": [],
-      "snapshot": {
-        "period": 0,
-        "state": "pre",
-        "is_final": false,
-        "is_break": false,
-        "is_halftime": false,
-        "status_name": "STATUS_SCHEDULED"
-      }
-    },
-    "401937101": {
-      "slate_date": "20261206",
-      "posted": [],
-      "snapshot": {
-        "period": 0,
-        "state": "pre",
-        "is_final": false,
-        "is_break": false,
-        "is_halftime": false,
-        "status_name": "STATUS_SCHEDULED"
-      }
-    },
-    "401937102": {
-      "slate_date": "20261206",
-      "posted": [],
-      "snapshot": {
-        "period": 0,
-        "state": "pre",
-        "is_final": false,
-        "is_break": false,
-        "is_halftime": false,
-        "status_name": "STATUS_SCHEDULED"
       }
     },
     "401937103": {
