@@ -6158,9 +6158,81 @@
     },
     "401910090": {
       "slate_date": "20261212",
+      "posted": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "final"
+      ],
+      "snapshot": {
+        "period": 4,
+        "state": "post",
+        "is_final": true,
+        "is_break": false,
+        "is_halftime": false,
+        "status_name": "STATUS_FINAL"
+      }
+    },
+    "401910091": {
+      "slate_date": "20261212",
+      "posted": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "final"
+      ],
+      "snapshot": {
+        "period": 4,
+        "state": "post",
+        "is_final": true,
+        "is_break": false,
+        "is_halftime": false,
+        "status_name": "STATUS_FINAL"
+      }
+    },
+    "401910092": {
+      "slate_date": "20261212",
+      "posted": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "final"
+      ],
+      "snapshot": {
+        "period": 4,
+        "state": "post",
+        "is_final": true,
+        "is_break": false,
+        "is_halftime": false,
+        "status_name": "STATUS_FINAL"
+      }
+    },
+    "401910093": {
+      "slate_date": "20261212",
+      "posted": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "final"
+      ],
+      "snapshot": {
+        "period": 4,
+        "state": "post",
+        "is_final": true,
+        "is_break": false,
+        "is_halftime": false,
+        "status_name": "STATUS_FINAL"
+      }
+    },
+    "401910094": {
+      "slate_date": "20261212",
       "posted": [],
       "snapshot": {
-        "period": 1,
+        "period": 4,
         "state": "in",
         "is_final": false,
         "is_break": false,
@@ -6168,88 +6240,40 @@
         "status_name": "STATUS_IN_PROGRESS"
       }
     },
-    "401910091": {
-      "slate_date": "20261212",
-      "posted": [],
-      "snapshot": {
-        "period": 0,
-        "state": "pre",
-        "is_final": false,
-        "is_break": false,
-        "is_halftime": false,
-        "status_name": "STATUS_SCHEDULED"
-      }
-    },
-    "401910092": {
-      "slate_date": "20261212",
-      "posted": [],
-      "snapshot": {
-        "period": 0,
-        "state": "pre",
-        "is_final": false,
-        "is_break": false,
-        "is_halftime": false,
-        "status_name": "STATUS_SCHEDULED"
-      }
-    },
-    "401910093": {
-      "slate_date": "20261212",
-      "posted": [],
-      "snapshot": {
-        "period": 0,
-        "state": "pre",
-        "is_final": false,
-        "is_break": false,
-        "is_halftime": false,
-        "status_name": "STATUS_SCHEDULED"
-      }
-    },
-    "401910094": {
-      "slate_date": "20261212",
-      "posted": [],
-      "snapshot": {
-        "period": 0,
-        "state": "pre",
-        "is_final": false,
-        "is_break": false,
-        "is_halftime": false,
-        "status_name": "STATUS_SCHEDULED"
-      }
-    },
     "401910095": {
       "slate_date": "20261212",
       "posted": [],
       "snapshot": {
-        "period": 0,
-        "state": "pre",
+        "period": 4,
+        "state": "in",
         "is_final": false,
         "is_break": false,
         "is_halftime": false,
-        "status_name": "STATUS_SCHEDULED"
+        "status_name": "STATUS_IN_PROGRESS"
       }
     },
     "401910096": {
       "slate_date": "20261212",
       "posted": [],
       "snapshot": {
-        "period": 0,
-        "state": "pre",
+        "period": 2,
+        "state": "in",
         "is_final": false,
-        "is_break": false,
-        "is_halftime": false,
-        "status_name": "STATUS_SCHEDULED"
+        "is_break": true,
+        "is_halftime": true,
+        "status_name": "STATUS_HALFTIME"
       }
     },
     "401910097": {
       "slate_date": "20261212",
       "posted": [],
       "snapshot": {
-        "period": 0,
-        "state": "pre",
+        "period": 2,
+        "state": "in",
         "is_final": false,
         "is_break": false,
         "is_halftime": false,
-        "status_name": "STATUS_SCHEDULED"
+        "status_name": "STATUS_IN_PROGRESS"
       }
     },
     "401910098": {
