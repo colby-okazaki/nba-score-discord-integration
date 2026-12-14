@@ -6302,9 +6302,81 @@
     },
     "401910098": {
       "slate_date": "20261213",
+      "posted": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "final"
+      ],
+      "snapshot": {
+        "period": 4,
+        "state": "post",
+        "is_final": true,
+        "is_break": false,
+        "is_halftime": false,
+        "status_name": "STATUS_FINAL"
+      }
+    },
+    "401910099": {
+      "slate_date": "20261213",
+      "posted": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "final"
+      ],
+      "snapshot": {
+        "period": 4,
+        "state": "post",
+        "is_final": true,
+        "is_break": false,
+        "is_halftime": false,
+        "status_name": "STATUS_FINAL"
+      }
+    },
+    "401910100": {
+      "slate_date": "20261213",
+      "posted": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "final"
+      ],
+      "snapshot": {
+        "period": 4,
+        "state": "post",
+        "is_final": true,
+        "is_break": false,
+        "is_halftime": false,
+        "status_name": "STATUS_FINAL"
+      }
+    },
+    "401910101": {
+      "slate_date": "20261213",
+      "posted": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "final"
+      ],
+      "snapshot": {
+        "period": 4,
+        "state": "post",
+        "is_final": true,
+        "is_break": false,
+        "is_halftime": false,
+        "status_name": "STATUS_FINAL"
+      }
+    },
+    "401910102": {
+      "slate_date": "20261213",
       "posted": [],
       "snapshot": {
-        "period": 2,
+        "period": 4,
         "state": "in",
         "is_final": false,
         "is_break": false,
@@ -6312,7 +6384,7 @@
         "status_name": "STATUS_IN_PROGRESS"
       }
     },
-    "401910099": {
+    "401910103": {
       "slate_date": "20261213",
       "posted": [],
       "snapshot": {
@@ -6322,54 +6394,6 @@
         "is_break": false,
         "is_halftime": false,
         "status_name": "STATUS_IN_PROGRESS"
-      }
-    },
-    "401910100": {
-      "slate_date": "20261213",
-      "posted": [],
-      "snapshot": {
-        "period": 0,
-        "state": "pre",
-        "is_final": false,
-        "is_break": false,
-        "is_halftime": false,
-        "status_name": "STATUS_SCHEDULED"
-      }
-    },
-    "401910101": {
-      "slate_date": "20261213",
-      "posted": [],
-      "snapshot": {
-        "period": 0,
-        "state": "pre",
-        "is_final": false,
-        "is_break": false,
-        "is_halftime": false,
-        "status_name": "STATUS_SCHEDULED"
-      }
-    },
-    "401910102": {
-      "slate_date": "20261213",
-      "posted": [],
-      "snapshot": {
-        "period": 0,
-        "state": "pre",
-        "is_final": false,
-        "is_break": false,
-        "is_halftime": false,
-        "status_name": "STATUS_SCHEDULED"
-      }
-    },
-    "401910103": {
-      "slate_date": "20261213",
-      "posted": [],
-      "snapshot": {
-        "period": 0,
-        "state": "pre",
-        "is_final": false,
-        "is_break": false,
-        "is_halftime": false,
-        "status_name": "STATUS_SCHEDULED"
       }
     },
     "401910104": {
