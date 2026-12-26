@@ -7996,12 +7996,12 @@
       "slate_date": "20261226",
       "posted": [],
       "snapshot": {
-        "period": 0,
-        "state": "pre",
+        "period": 3,
+        "state": "in",
         "is_final": false,
         "is_break": false,
         "is_halftime": false,
-        "status_name": "STATUS_SCHEDULED"
+        "status_name": "STATUS_IN_PROGRESS"
       }
     },
     "401910188": {
@@ -8560,7 +8560,7 @@
       "backfilled": false
     },
     "20261226": {
-      "schedule_posted": false,
+      "schedule_posted": true,
       "summary_posted": false,
       "backfilled": false
     },
